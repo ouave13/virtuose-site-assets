@@ -4,22 +4,91 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Subway · Agence Virtuose</title>
+  <meta name="description" content="Subway : une réalisation de l’agence Virtuose.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="projet.css?v=mos5">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=un1">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <a class="close" href="../index.html#clients" aria-label="Retour">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
-  </a>
-  <p class="projet-name">Subway</p>
-  <main class="projet">
-    <video class="shot" muted loop playsinline autoplay preload="metadata" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa5503fda884d9b47c_subway-1.jpg" src="../videos/subway.mp4" aria-label="Photo Subway 1"></video>
-    <img class="shot" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa136710e33696d7ee_subway-2.jpg" alt="Photo Subway 2">
-    <img class="shot" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa25b2d7a918aaf827_subway-3.jpg" alt="Photo Subway 3">
-    <img class="shot" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa18d56e104ffaaf38_subway-4.jpg" alt="Photo Subway 4">
-    <img class="shot" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aab25b2d7a918aaf83c_subway-5.jpg" alt="Photo Subway 5">
-  </main>
-  <script src="projet.js"></script>
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="../index.html" aria-label="Agence Virtuose, accueil"></a>
+    <div class="nav-links">
+      <a href="../portfolio.html" aria-current="page">Portfolio</a>
+      <a href="../index.html#notre-mission">Notre mission</a>
+      <a href="../index.html#qui-sommes-nous">Qui sommes-nous</a>
+      <a href="../index.html#clients">Nos clients</a>
+      <a href="../index.html#nous-contacter">Nous contacter</a>
+      <a href="../index.html#rejoignez-nous">Rejoignez-nous</a>
+    </div>
+    <div class="nav-end">
+      <a class="nav-cta" href="mailto:hello@agencevirtuose.fr">On s’écrit</a>
+      <button class="nav-burger" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Ouvrir le menu"><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="menu" id="siteMenu" aria-hidden="true">
+    <nav class="menu-list" aria-label="Menu">
+      <a href="../portfolio.html" aria-current="page">Portfolio</a>
+      <a href="../index.html#notre-mission">Notre mission</a>
+      <a href="../index.html#qui-sommes-nous">Qui sommes-nous</a>
+      <a href="../index.html#clients">Nos clients</a>
+      <a href="../index.html#nous-contacter">Nous contacter</a>
+      <a href="../index.html#rejoignez-nous">Rejoignez-nous</a>
+    </nav>
+    <a class="menu-mail" href="mailto:hello@agencevirtuose.fr">hello@agencevirtuose.fr</a>
+  </div>
+
+  <div class="page">
+    <main class="main">
+      <section class="page-head">
+        <a class="back" href="../portfolio.html"><span aria-hidden="true">←</span> Portfolio</a>
+        <p class="kicker">Nos réalisations</p>
+        <h1 class="h1">Subway</h1>
+      </section>
+      <section class="shots">
+        <div class="shot shot-main" data-reveal><video class="loop" muted loop playsinline autoplay preload="metadata" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa5503fda884d9b47c_subway-1.jpg" src="../videos/subway.mp4" aria-label="Vidéo Subway"></video></div>
+        <div class="shot" data-reveal><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa136710e33696d7ee_subway-2.jpg" alt="Photo Subway 2"></div>
+        <div class="shot" data-reveal><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa25b2d7a918aaf827_subway-3.jpg" alt="Photo Subway 3"></div>
+        <div class="shot" data-reveal><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aaa18d56e104ffaaf38_subway-4.jpg" alt="Photo Subway 4"></div>
+        <div class="shot" data-reveal><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aab25b2d7a918aaf83c_subway-5.jpg" alt="Photo Subway 5"></div>
+      </section>
+      <a class="next" href="black-and-white.html">
+        <p class="kicker">Projet suivant</p>
+        <p class="h1">Black &amp; White</p>
+      </a>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <img class="footer-bg" loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119ef2140e15c9263ee2a_black-and-white-1.jpg" alt="">
+    <div class="footer-inner">
+      <a class="footer-logo" href="../index.html" aria-label="Agence Virtuose, accueil"></a>
+      <nav class="footer-col" aria-label="Plan du site">
+        <a href="../index.html">Accueil</a>
+        <a href="../portfolio.html">Portfolio</a>
+        <a href="../index.html#notre-mission">Notre mission</a>
+        <a href="../index.html#nous-contacter">Nous contacter</a>
+      </nav>
+      <div class="footer-col">
+        <strong>Agence Virtuose</strong>
+        <span>Paris</span>
+        <a class="is-gap" href="mailto:hello@agencevirtuose.fr">hello@agencevirtuose.fr</a>
+      </div>
+      <div class="footer-col">
+        <a href="https://www.instagram.com/virtuose.fr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@agencevirtuose.fr" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://www.linkedin.com/company/virtuose-agence-digitale/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="is-gap">©2026 Virtuose</span>
+        <span>Tous droits réservés</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../app.js?v=un1"></script>
 </body>
 </html>

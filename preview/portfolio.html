@@ -1,55 +1,151 @@
 <!DOCTYPE html>
-<html lang="fr" class="skip-intro">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Portfolio · Agence Virtuose</title>
+  <meta name="description" content="Le portfolio de l’agence Virtuose : photo, vidéo et social media pour les marques food.">
   <meta name="theme-color" content="#111111">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=fb53">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=un1">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body class="folio">
-  <nav class="nav">
-    <a class="nav-logo" href="index.html" aria-label="Agence Virtuose"><span class="logo-mark"></span></a>
-    <button class="nav-menu" type="button" aria-expanded="false" aria-controls="siteMenu">Menu</button>
+<body>
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="index.html" aria-label="Agence Virtuose, accueil"></a>
+    <div class="nav-links">
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="index.html#notre-mission">Notre mission</a>
+      <a href="index.html#qui-sommes-nous">Qui sommes-nous</a>
+      <a href="index.html#clients">Nos clients</a>
+      <a href="index.html#nous-contacter">Nous contacter</a>
+      <a href="index.html#rejoignez-nous">Rejoignez-nous</a>
+    </div>
+    <div class="nav-end">
+      <a class="nav-cta" href="mailto:hello@agencevirtuose.fr">On s’écrit</a>
+      <button class="nav-burger" type="button" aria-expanded="false" aria-controls="siteMenu" aria-label="Ouvrir le menu"><span></span><span></span></button>
+    </div>
   </nav>
-  <a class="call-sticky is-on" href="mailto:hello@agencevirtuose.fr">On s’écrit ?</a>
   <div class="menu" id="siteMenu" aria-hidden="true">
-    <nav class="menu-list">
-      <a class="menu-link" href="index.html#realisations"><span>Nos réalisations</span></a>
-      <a class="menu-link" href="portfolio.html"><span>Portfolio</span></a>
-      <a class="menu-link" href="index.html#qui-sommes-nous"><span>Qui sommes-nous</span></a>
-      <a class="menu-link" href="index.html#clients"><span>Nos clients</span></a>
-      <a class="menu-link" href="index.html#nous-contacter"><span>Nous contacter</span></a>
-      <a class="menu-link" href="index.html#rejoignez-nous"><span>Rejoignez-nous</span></a>
+    <nav class="menu-list" aria-label="Menu">
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+      <a href="index.html#notre-mission">Notre mission</a>
+      <a href="index.html#qui-sommes-nous">Qui sommes-nous</a>
+      <a href="index.html#clients">Nos clients</a>
+      <a href="index.html#nous-contacter">Nous contacter</a>
+      <a href="index.html#rejoignez-nous">Rejoignez-nous</a>
     </nav>
     <a class="menu-mail" href="mailto:hello@agencevirtuose.fr">hello@agencevirtuose.fr</a>
   </div>
 
-  <section class="page-portfolio">
-    <div class="mosaic">
-      <a class="tile-video s22" href="index.html#top">
-        <video muted loop playsinline autoplay preload="metadata" poster="hero-poster.jpg"
-          src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11acf25b2d7a918ab083b_header-virtuose-1080p.mp4"></video>
-        <span class="mosaic-cap">Showreel</span>
-      </a>
-      <a class="s12" href="projets/subway.html"><video class="tile-loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aab25b2d7a918aaf83c_subway-5.jpg" src="videos/subway.mp4"></video></a>
-      <a class="s11" href="projets/black-and-white.html"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119f07efaad81744dbe5f_black-and-white-5.jpg" alt="Black & White"></a>
-      <a class="s11" href="projets/aroma-caffe.html"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119eebe97da6a34387fb1_aroma-caffe-2.jpg" alt="Aroma Caffè"></a>
-      <a class="s11" href="projets/nach.html"><video class="tile-loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a7dbe97da6a3438d797_nach-2.jpg" src="videos/nach.mp4"></video></a>
-      <a class="s21" href="projets/fatburger.html"><video class="tile-loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a4ff3164524c527e55c_fatburger-2.jpg" src="videos/fatburger.mp4"></video></a>
-      <a class="s11" href="projets/nonna-teresa.html"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a7ebffc1115355cd151_nonna-teresa-5.jpg" alt="Nonna Teresa"></a>
-      <a class="s22 crop-roar" href="projets/roar-burger.html"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aa4a0a94d240dfcfbfb_roar-burger-3.jpg" alt="Roar"></a>
-      <a class="s12" href="projets/buna.html"><video class="tile-loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119f16c03ecf840f667ec_buna-2.jpg" src="videos/buna.mp4"></video></a>
-      <a class="s21" href="projets/hash-burger.html"><video class="tile-loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a506c0f9545753fbddf_hash-burger-2.jpg" src="videos/hash.mp4"></video></a>
-      <a class="s11" href="projets/kova.html"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a7c7efaad81744df709_kova-2.jpg" alt="Kova"></a>
-      <a class="s21 crop-sauce" href="projets/sauce.html"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aa62715fbedc861e079_sauce-3.jpg" alt="Sauce"></a>
-      <a class="s11" href="projets/cafe-alma.html"><video class="tile-loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119f26c0f9545753f8e08_cafe-alma-2.jpg" src="videos/alma.mp4"></video></a>
+  <div class="page">
+    <main class="main">
+      <section class="page-head">
+        <p class="kicker">Nos réalisations</p>
+        <h1 class="h1">Portfolio</h1>
+      </section>
+      <section class="work">
+        <div class="cards">
+        <a class="card" href="projets/subway.html" aria-label="Subway" data-reveal>
+          <video class="loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aab25b2d7a918aaf83c_subway-5.jpg" src="videos/subway.mp4" aria-hidden="true"></video>
+          <span class="card-over" aria-hidden="true"><span>Subway</span></span>
+          <span class="card-name" aria-hidden="true">Subway</span>
+        </a>
+        <a class="card" href="projets/black-and-white.html" aria-label="Black &amp; White" data-reveal>
+          <img fetchpriority="high" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119f07efaad81744dbe5f_black-and-white-5.jpg" alt="">
+          <span class="card-over" aria-hidden="true"><span>Black &amp; White</span></span>
+          <span class="card-name" aria-hidden="true">Black &amp; White</span>
+        </a>
+        <a class="card" href="projets/nach.html" aria-label="NACH!" data-reveal>
+          <video class="loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a7dbe97da6a3438d797_nach-2.jpg" src="videos/nach.mp4" aria-hidden="true"></video>
+          <span class="card-over" aria-hidden="true"><span>NACH!</span></span>
+          <span class="card-name" aria-hidden="true">NACH!</span>
+        </a>
+        <a class="card" href="projets/aroma-caffe.html" aria-label="Aroma Caffè" data-reveal>
+          <img fetchpriority="high" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119eebe97da6a34387fb1_aroma-caffe-2.jpg" alt="">
+          <span class="card-over" aria-hidden="true"><span>Aroma Caffè</span></span>
+          <span class="card-name" aria-hidden="true">Aroma Caffè</span>
+        </a>
+        <a class="card" href="projets/nonna-teresa.html" aria-label="Nonna Teresa" data-reveal>
+          <img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a7ebffc1115355cd151_nonna-teresa-5.jpg" alt="">
+          <span class="card-over" aria-hidden="true"><span>Nonna Teresa</span></span>
+          <span class="card-name" aria-hidden="true">Nonna Teresa</span>
+        </a>
+        <a class="card" href="projets/fatburger.html" aria-label="Fatburger" data-reveal>
+          <video class="loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a4ff3164524c527e55c_fatburger-2.jpg" src="videos/fatburger.mp4" aria-hidden="true"></video>
+          <span class="card-over" aria-hidden="true"><span>Fatburger</span></span>
+          <span class="card-name" aria-hidden="true">Fatburger</span>
+        </a>
+        <a class="card crop-roar" href="projets/roar-burger.html" aria-label="Roar Burger" data-reveal>
+          <img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aa4a0a94d240dfcfbfb_roar-burger-3.jpg" alt="">
+          <span class="card-over" aria-hidden="true"><span>Roar Burger</span></span>
+          <span class="card-name" aria-hidden="true">Roar Burger</span>
+        </a>
+        <a class="card" href="projets/buna.html" aria-label="Buna" data-reveal>
+          <video class="loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119f16c03ecf840f667ec_buna-2.jpg" src="videos/buna.mp4" aria-hidden="true"></video>
+          <span class="card-over" aria-hidden="true"><span>Buna</span></span>
+          <span class="card-name" aria-hidden="true">Buna</span>
+        </a>
+        <a class="card" href="projets/hash-burger.html" aria-label="Hash Burger" data-reveal>
+          <video class="loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a506c0f9545753fbddf_hash-burger-2.jpg" src="videos/hash.mp4" aria-hidden="true"></video>
+          <span class="card-over" aria-hidden="true"><span>Hash Burger</span></span>
+          <span class="card-name" aria-hidden="true">Hash Burger</span>
+        </a>
+        <a class="card" href="projets/kova.html" aria-label="Kova" data-reveal>
+          <img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11a7c7efaad81744df709_kova-2.jpg" alt="">
+          <span class="card-over" aria-hidden="true"><span>Kova</span></span>
+          <span class="card-name" aria-hidden="true">Kova</span>
+        </a>
+        <a class="card" href="projets/cafe-alma.html" aria-label="Café Alma" data-reveal>
+          <video class="loop" muted loop playsinline preload="none" poster="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119f26c0f9545753f8e08_cafe-alma-2.jpg" src="videos/alma.mp4" aria-hidden="true"></video>
+          <span class="card-over" aria-hidden="true"><span>Café Alma</span></span>
+          <span class="card-name" aria-hidden="true">Café Alma</span>
+        </a>
+        <a class="card crop-sauce" href="projets/sauce.html" aria-label="Sauce" data-reveal>
+          <img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11aa62715fbedc861e079_sauce-3.jpg" alt="">
+          <span class="card-over" aria-hidden="true"><span>Sauce</span></span>
+          <span class="card-name" aria-hidden="true">Sauce</span>
+        </a>
+        </div>
+      </section>
+    <section class="contact is-short">
+      <p class="kicker" data-reveal>Un projet ?</p>
+      <p class="contact-big" data-reveal>Dites-nous tout.</p>
+      <a class="btn" href="index.html#nous-contacter" data-reveal>Nous contacter</a>
+    </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <img class="footer-bg" loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119ef2140e15c9263ee2a_black-and-white-1.jpg" alt="">
+    <div class="footer-inner">
+      <a class="footer-logo" href="index.html" aria-label="Agence Virtuose, accueil"></a>
+      <nav class="footer-col" aria-label="Plan du site">
+        <a href="index.html">Accueil</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="index.html#notre-mission">Notre mission</a>
+        <a href="index.html#nous-contacter">Nous contacter</a>
+      </nav>
+      <div class="footer-col">
+        <strong>Agence Virtuose</strong>
+        <span>Paris</span>
+        <a class="is-gap" href="mailto:hello@agencevirtuose.fr">hello@agencevirtuose.fr</a>
+      </div>
+      <div class="footer-col">
+        <a href="https://www.instagram.com/virtuose.fr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@agencevirtuose.fr" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://www.linkedin.com/company/virtuose-agence-digitale/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="is-gap">©2026 Virtuose</span>
+        <span>Tous droits réservés</span>
+      </div>
     </div>
-  </section>
-  <script src="app.js?v=fb52"></script>
+  </footer>
+  <script src="app.js?v=un1"></script>
 </body>
 </html>
