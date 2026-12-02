@@ -96,11 +96,10 @@
     v.volume = 0;
   });
 
+  var inView = new Set();
+
   if (heroVideo) {
     playSafe(heroVideo);
-    ['touchstart', 'click'].forEach(function (ev) {
-      document.addEventListener(ev, function () { syncNav(); }, { once: true, passive: true });
-    });
     document.addEventListener('visibilitychange', syncNav);
   }
 
@@ -110,15 +109,29 @@
       entries.forEach(function (entry) {
         var v = entry.target;
         if (entry.isIntersecting) {
+          inView.add(v);
           if (v.getAttribute('preload') === 'none') v.preload = 'auto';
           playSafe(v);
         } else {
+          inView.delete(v);
           v.pause();
         }
       });
     }, { threshold: 0.35 });
     loops.forEach(function (v) { loopWatch.observe(v); });
   }
+
+  /* iOS en économie d'énergie refuse la lecture auto : chaque geste relance les vidéos visibles */
+  var gestures = ['touchend', 'click', 'keydown'];
+  function kick() {
+    var waiting = [];
+    if (heroVideo && main && main.getBoundingClientRect().top > 0) waiting.push(heroVideo);
+    inView.forEach(function (v) { waiting.push(v); });
+    waiting.forEach(function (v) {
+      if (v.paused) playSafe(v);
+    });
+  }
+  gestures.forEach(function (ev) { document.addEventListener(ev, kick, { passive: true }); });
 
   /* ---------- Apparitions au défilement ---------- */
 
