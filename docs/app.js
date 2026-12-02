@@ -31,6 +31,7 @@
     if (footShown) clear = true;
     nav.classList.toggle('is-clear', clear);
     nav.classList.toggle('is-bare', (heroShown || footShown) && !body.classList.contains('is-menu-open'));
+    nav.classList.toggle('is-on-green', footShown && !heroShown && !body.classList.contains('is-menu-open'));
     if (heroVideo) {
       var visible = !!main && mainTop > 0;
       if (visible && heroVideo.paused && !document.hidden) playSafe(heroVideo);

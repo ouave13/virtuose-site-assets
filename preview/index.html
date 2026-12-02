@@ -10,10 +10,7 @@
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=un1">
+  <link rel="stylesheet" href="styles.css?v=cl3">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -49,7 +46,13 @@
       <video class="hero-media" muted loop playsinline webkit-playsinline autoplay preload="metadata" poster="hero-poster.jpg" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa11acf25b2d7a918ab083b_header-virtuose-1080p.mp4"></video>
       <div class="hero-veil" aria-hidden="true"></div>
       <div class="hero-inner">
-        <p class="hero-text">Photo, vidéo, community management et stratégie social media à Paris.</p>
+        <ul class="hero-text" aria-label="Nos services">
+          <li>Photos</li>
+          <li>Vidéos</li>
+          <li>Social media management</li>
+          <li>Stratégie digitale</li>
+          <li>Identité de marque</li>
+        </ul>
         <h1 class="hero-title" aria-label="Agence créative des marques food">
           <span aria-hidden="true"><i>Agence créative</i></span>
           <span aria-hidden="true"><i>des marques food</i></span>
@@ -208,16 +211,15 @@
             <p class="club-num">200+</p>
             <p>Membres<br>Shootings rémunérés</p>
           </div>
-          <div class="club-shot" data-reveal>
-            <img loading="lazy" decoding="async" src="club-gros-gourmands.jpg" alt="Membre du Club Gros Gourmands">
-          </div>
+          <figure class="club-collage" data-reveal>
+            <img loading="lazy" decoding="async" src="club-collage.webp" width="1780" height="1080" alt="Collage de photos des membres du Club Gros Gourmands">
+          </figure>
         </div>
       </section>
     </main>
   </div>
 
   <footer class="footer">
-    <img class="footer-bg" loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/6aa02deb3403bca8b8acff5d/6aa119ef2140e15c9263ee2a_black-and-white-1.jpg" alt="">
     <div class="footer-inner">
       <a class="footer-logo" href="index.html" aria-label="Agence Virtuose, accueil"></a>
       <nav class="footer-col" aria-label="Plan du site">
@@ -235,13 +237,15 @@
         <a href="https://www.instagram.com/virtuose.fr" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://www.tiktok.com/@agencevirtuose.fr" target="_blank" rel="noopener noreferrer">TikTok</a>
         <a href="https://www.linkedin.com/company/virtuose-agence-digitale/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <span class="is-gap">©2026 Virtuose</span>
-        <span>Tous droits réservés</span>
       </div>
+    </div>
+    <div class="footer-legal">
+      <span>©2026 Agence Virtuose</span>
+      <span>Tous droits réservés</span>
     </div>
   </footer>
 
   <div class="peek" id="clientPeek" aria-hidden="true"><img alt=""></div>
-  <script src="app.js?v=un1"></script>
+  <script src="app.js?v=cl3"></script>
 </body>
 </html>
