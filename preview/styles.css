@@ -592,6 +592,8 @@ h3 { margin: 0; font-weight: 400; }
   color: var(--green);
 }
 
+.words li + li { margin-top: 0.32em; }
+
 .mission-info {
   position: sticky;
   top: 0;
